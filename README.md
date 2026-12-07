@@ -1,16 +1,30 @@
-## Hi there 👋
+# Lily Aguirre
 
-<!--
-**Lily-CS/Lily-CS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**M.S. Cybersecurity Engineering, UW Bothell · Expected 2028**  
+Application security and secure software engineering · Seattle, WA  
+[LinkedIn](https://www.linkedin.com/in/lily-aguirre-9537a31a1) · [Portfolio repository](https://github.com/Lily-CS/Portfolio)
 
-Here are some ideas to get you started:
+I’m interested in how a security requirement becomes a decision in the design, a control in the code, and a test someone else can run. I’m seeking Summer 2027 internships in application security and secure software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+### [Secure REST API](https://github.com/Lily-CS/Secure-REST-API) · In development
+
+I’m building a FastAPI service for managing security findings. The current scaffold includes a health endpoint and a Dockerfile. My next milestone is to enforce and test a simple rule: analysts can read their own findings, while administrators can review findings across accounts.
+
+[Current API code](https://github.com/Lily-CS/Secure-REST-API/blob/main/app/main.py) · [Dockerfile](https://github.com/Lily-CS/Secure-REST-API/blob/main/Dockerfile)
+
+## Selected work
+
+| Project | What I did | Evidence |
+| --- | --- | --- |
+| [Secure Support Ticket System](https://github.com/Lily-CS/Ticket_System) · Design case study | Defined requester, agent, and admin permissions for a university help desk. Designed a boundary between public comments and private staff notes. | [Project brief](https://github.com/Lily-CS/Ticket_System/blob/main/docs/project-brief.md) · [Authorization test plan](https://github.com/Lily-CS/Ticket_System/blob/main/docs/testing/test-plan.md) |
+| [Personal Portfolio](https://github.com/Lily-CS/Portfolio) · Web project | Built a personal portfolio with React, TypeScript, and Tailwind. | [Source and local setup](https://github.com/Lily-CS/Portfolio/blob/main/README.md) |
+
+## Research in progress
+
+**Secure IoT for shared laundry.** I’m designing a read-only retrofit that uses vibration to distinguish a completed washer cycle from a temporary pause. The design keeps raw sensor readings local and sends only a completion event.
+
+## Cybersecurity leadership
+
+I lead the ThinkCyber chapter at UW Bothell and founded the campus WiCyS chapter. My [WiCyS leadership summary](https://github.com/Lily-CS/WiCySClubManagement) documents how I coordinated officers, workshops, and partnerships.
